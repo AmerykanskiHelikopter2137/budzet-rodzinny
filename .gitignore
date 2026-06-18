@@ -1,0 +1,24 @@
+# Zaleznosci
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Zmienne srodowiskowe - NIGDY nie wysylamy kluczy API na GitHub
+.env
+.env.local
+.env*.local
+
+# Logi
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System
+.DS_Store
+Thumbs.db
+
+# Edytor
+.vscode/
+.idea/
